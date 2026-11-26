@@ -1,20 +1,6 @@
 # Ellipsometry Lab
 
-A single-file Streamlit conversion of `Ellipsometer.ipynb`. All app logic lives in `ellipsometer_app.py`; the notebook is not needed to run it.
-
-## Run locally
-
-Use Python 3.12 or 3.13. Open a terminal in the folder containing these files:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m streamlit run ellipsometer_app.py
-```
-
-Then open the local URL printed by Streamlit (normally http://localhost:8501).
-
-On macOS or Linux, use `.venv/bin/python` instead of `.venv\Scripts\python.exe`.
+Open the website:https://elipsometry.streamlit.app/
 
 ## Use the website
 
